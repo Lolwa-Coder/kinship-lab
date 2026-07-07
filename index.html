@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kinship Lab — how cultures name their kin</title>
+  <meta name="description" content="An interactive tour of the seven classic kinship terminology systems. Same family, seven ways to name it." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="eyebrow">Anthropology · interactive</div>
+    <h1>Kinship <em>Lab</em></h1>
+    <p>Here is one ordinary family. Now watch what happens to everyone's <em>name</em> as you move between cultures — the same cousin becomes a brother, a stranger, or the person you're expected to marry. Pick a system below.</p>
+  </header>
+
+  <div id="tabs"></div>
+
+  <main>
+    <div class="stage">
+      <svg id="tree" viewBox="0 0 1000 460" xmlns="http://www.w3.org/2000/svg"></svg>
+    </div>
+
+    <aside>
+      <div class="card">
+        <div id="blurb"></div>
+        <div id="where"></div>
+        <div id="stat"></div>
+      </div>
+      <div class="card">
+        <div class="card-label">Who shares a name</div>
+        <div id="legend"></div>
+      </div>
+      <div class="card hint">
+        <span class="keys"><b>△</b> a man &nbsp;·&nbsp; <b>○</b> a woman &nbsp;·&nbsp; <b>▢</b> you &nbsp;·&nbsp; <b>=</b> a marriage</span>
+        <b>Hover</b> anyone to hear who they are and why they get that name.<br>
+        <b>Hover</b> a name in the list to see everyone who shares it.<br>
+        <b>Tap</b> a person to follow their name across all seven cultures.
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    Built with the seven classic terminologies described by Lewis Henry Morgan and George Peter Murdock — Eskimo, Hawaiian, Sudanese, Iroquois, Dravidian, Crow &amp; Omaha.
+  </footer>
+
+  <div id="tooltip"></div>
+  <div id="detail"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
