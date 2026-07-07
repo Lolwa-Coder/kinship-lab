@@ -22,15 +22,6 @@ Move between systems and watch every relative's *term* recompute live. The same 
 - **Hover** a name in the legend to highlight everyone who shares it.
 - **Tap** a person to follow their term across all seven systems.
 
-## Running locally
-
-It's a static site — no build step. Open `index.html`, or serve the folder:
-
-```bash
-python -m http.server 4173
-```
-
-Then visit <http://localhost:4173>.
 
 ## Credits
 
